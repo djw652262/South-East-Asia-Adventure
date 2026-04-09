@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilson's Southeast Asia Adventure</title>
+  <meta
+    name="description"
+    content="A cinematic travel journal following Wilson's route through Hong Kong, Phuket, Bangkok, and Hoi An."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="top">
+      <nav class="topbar">
+        <a class="brand" href="#top">Wilson's Southeast Asia Adventure</a>
+        <a class="topbar-link" href="#journey-map">View the trip map</a>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Toronto to Southeast Asia</p>
+          <h1>One big trip, four unforgettable stops.</h1>
+          <p class="hero-text">
+            This gallery follows the route in order, starting with Hong Kong and moving through
+            Phuket, Bangkok, and Hoi An, with each chapter broken into the moments that defined it.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button--primary" href="#journey-map">Start with the map</a>
+            <a class="button button--ghost" href="#destinations">Jump to the photos</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-label">Stops</span>
+              <strong>4 destinations</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Photo story</span>
+              <strong>Sectioned by adventures, food, stays, and more</strong>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Mood</span>
+              <strong>Warm, cinematic, and personal</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="eyebrow">Route overview</p>
+          <ol class="route-list">
+            <li>Hong Kong</li>
+            <li>Phuket</li>
+            <li>Bangkok</li>
+            <li>Hoi An</li>
+          </ol>
+          <p class="panel-note">
+            A skyline arrival, island days, big-city energy, and a lantern-lit finale.
+          </p>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section route-overview" id="journey-map">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Trip map</p>
+            <h2>The full route at a glance</h2>
+          </div>
+          <p>
+            Before the photos begin, here is the bigger picture of the journey across East and Southeast Asia.
+          </p>
+        </div>
+
+        <div class="journey-map-layout">
+          <div class="journey-map-frame">
+            <img
+              src="./photos/1%20map%20of%20travels/colorful_travel_map.png"
+              alt="Colorful map showing the destinations visited on the trip"
+              loading="eager"
+            >
+          </div>
+
+          <div class="journey-map-copy">
+            <p class="eyebrow">Visited locations</p>
+            <div class="destination-nav" aria-label="Destination navigation">
+              <a class="destination-pill" href="#hong-kong">Hong Kong</a>
+              <a class="destination-pill" href="#phuket">Phuket</a>
+              <a class="destination-pill" href="#bangkok">Bangkok</a>
+              <a class="destination-pill" href="#hoi-an">Hoi An</a>
+            </div>
+            <p class="journey-map-note">
+              The trip begins with the pulse of Hong Kong, opens into the beaches and island scenes of Phuket,
+              picks up speed in Bangkok, and closes in the softer rhythm of Hoi An.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" id="destinations">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Photo chapters</p>
+            <h2>Every destination, organized by the moments that shaped it</h2>
+          </div>
+          <p>
+            Each stop is grouped into its own themed sections so the story flows naturally from one experience to the next.
+          </p>
+        </div>
+
+        <div class="destination-nav" aria-label="Destination navigation">
+          <a class="destination-pill" href="#hong-kong">Hong Kong</a>
+          <a class="destination-pill" href="#phuket">Phuket</a>
+          <a class="destination-pill" href="#bangkok">Bangkok</a>
+          <a class="destination-pill" href="#hoi-an">Hoi An</a>
+        </div>
+      </section>
+
+      <section class="section destination" id="hong-kong" data-destination="hong-kong"></section>
+      <section class="section destination" id="phuket" data-destination="phuket"></section>
+      <section class="section destination" id="bangkok" data-destination="bangkok"></section>
+      <section class="section destination" id="hoi-an" data-destination="hoi-an"></section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Personal travel photography from Wilson's East and Southeast Asia trip.</p>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
